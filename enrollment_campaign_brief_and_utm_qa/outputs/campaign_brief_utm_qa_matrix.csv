@@ -1,0 +1,7 @@
+flight_id,program_tier,utm_source,utm_medium,utm_campaign,brief_signed_off,landing_page_qa,email_flow_qa,utm_taxonomy_valid,launch_ready
+FLT-01,Online_Graduate,google_ads,paid_search,fall_degree_intent,True,True,True,True,True
+FLT-02,Immersion_Undergrad,meta_ads,paid_social,campus_info_session,True,True,True,True,True
+FLT-03,Online_Certificate,email_crm,lifecycle_email,career_outcome_nurture,True,True,True,True,True
+FLT-04,Immersion_Graduate,dv360,programmatic_display,regional_awareness_q4,True,True,True,True,True
+FLT-05,Professional_Dev,linkedin_ads,paid_social,educator_leadership_webinar,True,True,True,True,True
+FLT-06,Online_Graduate,partner_portal,referral_web,priority_program_launch,True,True,True,True,True

@@ -1,0 +1,10 @@
+{
+  "module": "enrollment_campaign_brief_and_utm_qa",
+  "root_verified_records_linked": 76330,
+  "root_channels_benchmarked": 6,
+  "root_tracking_gap_categories": 6,
+  "campaign_flights_audited": 6,
+  "utm_taxonomy_compliance_pct": 100.0,
+  "launch_readiness_pass_rate_pct": 100.0,
+  "zero_defect_launch_gate": true
+}
